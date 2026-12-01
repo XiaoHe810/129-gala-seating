@@ -1,4 +1,4 @@
-const CACHE = "129-gala-seating-v2";
+const CACHE = "129-gala-seating-v3";
 const entry = new URL("./index.html", self.location.href).href;
 
 self.addEventListener("install", event => {
